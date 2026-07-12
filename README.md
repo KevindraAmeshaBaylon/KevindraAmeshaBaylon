@@ -13,11 +13,6 @@ I am currently at my first year in the journey of pursuing my degree in Software
 
 ---
 
-### 📊 My GitHub Stats
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
----
-
 ### 📬 Connect with Me
 *   **LinkedIn:** [Kevindra Amesha Baylon](www.linkedin.com/in/kevindra-amesha-baylon)
 
