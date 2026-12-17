@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Kevindra Amesha Baylon!
 
-### 🎓 Software Engineering Student
-I am currently at my first year in the journey of pursuing my degree in Software Engineering. I love building clean, functional applications and figuring out how complex backend systems work under the hood.
+### 🎓 Computer Science Student (with software engineering background)
+I am currently at my second year (Higher Narional Diploma in Software engineering) in the journey of pursuing my degree in Computer Science with Artificial Intelligence. I love building clean, functional applications and figuring out how complex backend systems work under the hood.
 
 ---
 
@@ -9,7 +9,7 @@ I am currently at my first year in the journey of pursuing my degree in Software
 *   **Languages:** JavaScript (Intermediate), Java (Academic), PHP(Academic), CSS(Intermediate), C#(Academic), C Programming(Academic), HTML(Proefficient)
 *   **Web Frameworks:** .NET Framework
 *   **Databases & Tools:** MySQL, SQLServer, Git & GitHub, Postman
-*   **Currently Learning:** Cloud Fundamentals (AWS), Python language, Adobe package tools 
+*   **Currently Learning:** Cloud Fundamentals (AWS), Python language(Self Learning), SpringBoot Framework, ReactJS(Self Learning), Micorservices, RestAPIs.
 
 ---
 
